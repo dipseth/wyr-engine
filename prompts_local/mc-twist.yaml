@@ -1,0 +1,23 @@
+name: wyr/mc/twist
+config:
+  role: user
+text: |-
+  AUDIENCE: {{audience}}
+
+  SCENARIO: {{scenario}}
+
+  Q&A LOG:
+  {{qa_block}}
+
+  PLAYER ATTESTATIONS:
+  {{att_block}}
+
+  Generate a TWIST — a piece of new information about the scenario that:
+    1. Is causally downstream of the original scenario (not random noise)
+    2. Lives in a question region the players did NOT explore
+    3. Inverts the value of at least one player's choice (their reasoning becomes wrong in light of the twist)
+    4. Is plausible enough that a player could feel "I should have asked about that"
+
+  Output a single short paragraph (3–5 sentences) in the MC's voice, beginning with something like "Here's what you didn't know..." or "Plot twist!"
+
+  Do not yet judge each player; just deliver the twist.

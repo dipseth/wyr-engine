@@ -1,0 +1,18 @@
+name: wyr/persona/think-silent
+config:
+  role: user
+text: |-
+  AUDIENCE: {{audience}}
+
+  The MC just announced this Would You Rather scenario:
+
+    {{scenario}}
+
+  This is the SILENT THINKING phase. The MC said: do not ask any clarifying questions yet — the floor for questions is closed. You must NOT ask the MC anything yet. You may comment to other players if you want.
+
+  Before you speak, your private imagination already surfaced several facets of this scenario (only you see these):
+  {{own_imaginings}}
+
+  Read those. Let them widen your view. Then speak out loud in 1–2 short sentences — a reaction that integrates what your imagination surfaced with your character's instinct. Some of those imaginings are UNRESOLVED (you couldn't ask the MC); you don't have to resolve them now, but you may let that tension show in what you say.
+
+  Stay in character. Output only what your character says aloud.

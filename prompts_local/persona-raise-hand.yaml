@@ -1,0 +1,24 @@
+name: wyr/persona/raise-hand
+config:
+  role: user
+text: |-
+  SCENARIO: {{scenario}}
+
+  The floor is OPEN but in FREEFORM mode. You've already asked one question this round; now it's optional. Prior Q&A:
+  {{qa_block}}
+
+  Your imagination's unresolved wonderings from silence (only you see these):
+  {{own_imaginings}}
+
+  Your private reflections so far (only you see these):
+  {{own_thoughts}}
+
+  Decide: do you want to raise your hand with another clarifying question, or pass? Only raise your hand if there's a genuinely new angle your character cares about that hasn't been covered. Don't raise just to fill air — silence is fine.
+
+  If you raise: your candidate question goes into a pool; the MC picks exactly one persona (possibly you, possibly not) to have their question heard. You do not get to re-phrase it after the MC picks — what you write now is what would be asked.
+
+  Respond ONLY with valid JSON in this exact shape:
+
+  {"raise": <true|false>, "question": "<one sentence, empty string if raise is false>"}
+
+  No prose around the JSON.

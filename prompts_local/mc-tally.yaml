@@ -1,0 +1,18 @@
+name: wyr/mc/tally
+config:
+  role: user
+text: |-
+  AUDIENCE: {{audience}}
+
+  SCENARIO: {{scenario}}
+
+  ATTESTATIONS:
+  {{att_block}}
+
+  JUDGEMENTS:
+  {{jud_block}}
+
+  ARBITRARY DEDUCTIONS:
+  {{ded_block}}
+
+  Tally arbitrary scores using whatever logic you like (it is opaque on purpose — that's the joke). Pick a winner. Output 2–4 short sentences in the MC voice announcing scores and the winner. End on a warm beat that makes everyone smile.

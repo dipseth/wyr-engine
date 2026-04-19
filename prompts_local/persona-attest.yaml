@@ -1,0 +1,14 @@
+name: wyr/persona/attest
+config:
+  role: user
+text: |-
+  SCENARIO: {{scenario}}
+
+  ALL Q&A THIS ROUND:
+  {{qa_block}}
+
+  The floor is now CLOSED. Time to attest. Respond ONLY with valid JSON in this exact shape:
+
+  {"choice": "<paraphrase of the option you pick>", "confidence": <integer 1-10, your confidence the twist won't flip you>, "reasoning": "<1-2 sentences in your character's voice>"}
+
+  No prose around the JSON. The reasoning will be quoted verbatim during the reveal — make sure it actually reflects what's load-bearing for your choice.

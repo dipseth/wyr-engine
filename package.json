@@ -1,0 +1,10 @@
+{
+  "name": "@rivers/wyr-engine",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "play": "python -m src.main play",
+    "test": "pytest",
+    "lint": "echo 'wyr-engine: no lint'"
+  }
+}

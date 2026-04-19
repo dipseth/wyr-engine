@@ -1,0 +1,7 @@
+name: wyr/persona/imagine-widen
+config:
+  role: user
+text: |-
+  SCENARIO: {{scenario}}
+
+  Surface one facet of this scenario that the persona would benefit from pondering before they choose. Follow your character flavor. One facet only, 1–2 sentences.

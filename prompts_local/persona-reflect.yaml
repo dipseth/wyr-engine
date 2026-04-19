@@ -1,0 +1,18 @@
+name: wyr/persona/reflect
+config:
+  role: user
+text: |-
+  SCENARIO: {{scenario}}
+
+  Q&A so far this round (the most recent exchange just happened):
+  {{qa_block}}
+
+  Your imagination's earlier widenings (only you see these):
+  {{own_imaginings}}
+
+  Your prior private reflections (only you see these):
+  {{own_thoughts}}
+
+  This is a PRIVATE REFLECTION step. You are NOT asking anything right now. You are NOT committing to a preference. You are just thinking — in character — about what you just heard and how it might shift what you want to ask next (or whether you even need to ask again).
+
+  Output 1–2 short sentences of internal thought, phrased as your character. No questions. No decisions. No JSON.

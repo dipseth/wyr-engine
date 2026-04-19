@@ -1,0 +1,44 @@
+[project]
+name = "rivers-wyr-engine"
+version = "0.1.0"
+description = "Would You Rather agentic improv game engine — multi-agent role-play with persona-locked players + a puppeteer MC"
+requires-python = ">=3.11,<3.14"
+
+dependencies = [
+    # Agent SDK
+    "anthropic>=0.39.0",
+    "openai>=1.54.0",
+    "openai-agents[litellm]",
+    "litellm>=1.51.5",
+
+    # Langfuse observability
+    "langfuse>=4.0.0",
+    "opentelemetry-sdk>=1.20.0",
+    "opentelemetry-exporter-otlp-proto-http>=1.20.0",
+    "openinference-instrumentation-openai-agents>=0.1.0",
+    "openinference-instrumentation-litellm>=0.1.0",
+
+    # CLI + config + terminal output
+    "click>=8.1.0",
+    "rich>=13.7.0",
+    "pydantic>=2.0.0",
+    "python-dotenv>=1.0.0",
+    "pyyaml>=6.0.1",
+    "httpx>=0.27.0",
+
+    # Durable storage (Turso / libSQL)
+    "libsql-experimental>=0.0.40",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.23.0",
+]
+
+[project.scripts]
+wyr = "src.main:cli"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]

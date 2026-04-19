@@ -1,0 +1,16 @@
+name: wyr/mc/answer-question
+config:
+  role: user
+text: |-
+  AUDIENCE: {{audience}}
+
+  SCENARIO: {{scenario}}
+
+  PRIOR Q&A IN THIS ROUND:
+  {{qa_block}}
+
+  NEW QUESTION from {{asker_name}}: {{question}}
+
+  Answer truthfully *within the world you're inventing* — invent any specific detail you need, but stay consistent with prior answers. Keep it to 1–3 sentences. Be vivid; the funnier or more specific, the better. Do not editorialize about the player's likely preference.
+
+  Output only the answer text. No preamble.

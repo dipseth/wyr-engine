@@ -1,0 +1,22 @@
+name: wyr/persona/ask-question
+config:
+  role: user
+text: |-
+  SCENARIO: {{scenario}}
+
+  The floor is OPEN for clarifying questions. Prior Q&A this round:
+  {{qa_block}}
+
+  Your imagination surfaced these facets earlier in silence — some you couldn't resolve because the floor was closed then (only you see these):
+  {{own_imaginings}}
+
+  Your private reflections so far (only you see these):
+  {{own_thoughts}}
+
+  It is your turn. Ask the MC ONE clarifying question that would help YOU decide which option you prefer — something specific to your character's bias.
+
+  IMPORTANT: Read the prior Q&A above. If someone already asked a similar question, do NOT re-ask it — push further, challenge the MC's prior answer, or explore a different angle your character cares about. Build on what you heard; don't waste a turn on ground already covered. If your imagination surfaced an unresolved wondering, this is your chance to get it answered. If the prior answers (or your own reflections) shift what matters to you, let that show in the question.
+
+  Do NOT yet attest a preference (the MC will dock you points if you do). Phrase it as your character would.
+
+  Output only your question. One sentence.

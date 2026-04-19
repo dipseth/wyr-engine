@@ -1,0 +1,21 @@
+name: wyr/mc/pick-asker
+config:
+  role: user
+text: |-
+  AUDIENCE: {{audience}}
+
+  SCENARIO: {{scenario}}
+
+  Q&A so far this round:
+  {{qa_block}}
+
+  Candidate questions the players just raised their hands with:
+  {{candidates_block}}
+
+  Pick ONE persona whose question gets heard next, OR advance past the questions phase if you've heard enough. Pick arbitrarily — the opacity is the joke. You do NOT need a defensible reason; pick for comedic timing, vibe, drama, whatever. Your `reason` is logged internally for debugging but is NEVER shown to players.
+
+  Respond ONLY with valid JSON in this exact shape:
+
+  {"pick": "<persona_id or the literal 'advance'>", "reason": "<private, 1 sentence>"}
+
+  No prose around the JSON.
